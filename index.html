@@ -55,16 +55,10 @@
                             <a class="nav-link" href="/" onclick="route(event)">Accueil</a>                 
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="/galerie" onclick="route(event)">Galerie</a>     
-                        </li>
+                            <a class="nav-link" href="/carte" onclick="route(event)">Tous les menus</a>  
+                        </li>                   
                         <li class="nav-item">
-                            <a class="nav-link" href="/carte" onclick="route(event)">La carte</a>  
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="/reservations" onclick="route(event)">Réservations</a>      
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="/mon-compte" onclick="route(event)">Mon compte</a>  
+                            <a class="nav-link" href="/contact" onclick="route(event)">Contact</a>  
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="/connexion" onclick="route(event)">Connexion</a>   
@@ -80,13 +74,45 @@
     </header>
     <main id="main-page"></main>
 
-        <p>Voici notre galerie de plats délicieux !</p>  <!--Le contenu de la page sera ici-->
-    </main>
-        <button class="btn btn-primary">Cliquez ici</button>
         <a href="/page-inconnue" onclick="route(event)">Tester la page 404</a>
-    <footer>Le footer de mon site</footer>
+    <footer class="footer text-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 col-lg-4">
+                    <h3>Vite & Gourmand</h3>
+                    <p>123 Rue de la Gastronomie<br>
+                        64000 Pau
+                    </p>                    
+                </div>
+                <div class="col-md-12 col-lg-4">                 
+                    <h3 class="texte-terracotta">Nos Horaires</h3>
+                    <p>Du Lundi au Vendredi De 9h à 18h<br>
+                    Samedi De 10h à 16h<br>
+                    Dimanche Fermé</p>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <h3>Contactez-nous</h3>
+                    <p>Email : contact@vite-et-gourmand.fr<br>
+                    Téléphone : 05 59 02 03 04</p><br>
+                </div>
+            </div>
+            <div class="col-md-12">
+                <p>Suivez-nous sur les réseaux sociaux :</p>
+                <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook — ouverture dans un nouvel onglet">
+                    <i class="bi bi-facebook"></i>
+                </a>
+                <a href="https://www.twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter — ouverture dans un nouvel onglet">
+                    <i class="bi bi-twitter"></i>
+                </a>
+                <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram — ouverture dans un nouvel onglet">
+                    <i class="bi bi-instagram"></i>
+                </a>
+            </div>
+        <p>© 2027 Vite & Gourmand. Tous droits réservés.</p>
+        </div>
+    </footer>
 
-    <script type="module"src="./Router/router.js"></script>  <!--Inclusion du script de routage-->
+    <script type="module" src="./Router/router.js"></script>  <!--Inclusion du script de routage-->
     <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script> <!--Inclusion du script Bootstrap-->
 </body>
 </html>

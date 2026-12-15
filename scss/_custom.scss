@@ -38,8 +38,7 @@ $primary: $marron;
 $secondary: $marron-glace;
 $success: $vert-kaki;
 $danger: $rouge;
-
-$body-bg: $creme;
+$body-bg: $blanc;
 $body-color: $marron;
 $link-color: $terracotta;
 
@@ -54,6 +53,7 @@ body {
   font-size: $taille-texte;
   font-weight: $graisse-normale;
   line-height: $interligne-texte;
+  background-color: $blanc;
 }
 
 h1 {
@@ -74,23 +74,26 @@ h2 {
   font-weight: $graisse-semi-grasse;
 }
 
-@import "../node_modules/bootstrap/scss/bootstrap";     // Option A: Inclure la Bibliothèque Bootstrap
-
 // Fond crème de l'en-tête
 .site-header {
-  background-color: #FFF8F0;
+  background-color: $creme;
 }
 
-// Nom du site
+// Couleur de la Navbar
 .site-header .navbar-brand {
-  color: #3A2A24;
+  color: $marron;
   font-family: "Inter", sans-serif;
   font-weight: 700;
+}
+// Bouton du menu burger : bordure marron sur fond crème
+.site-header .navbar-toggler {
+  color: $marron;
+  border-color: $marron;
 }
 
 // Liens de navigation
 .site-header .nav-link {
-  color: #3A2A24;
+  color: $marron;
   font-family: "Inter", sans-serif;
   font-weight: 600;
 }
@@ -98,12 +101,27 @@ h2 {
 // Couleur des liens au survol ou au clavier
 .site-header .nav-link:hover,
 .site-header .nav-link:focus-visible {
-  color: #9E4127;
+  color: $terracotta;
 }
 
 // Repère visible pendant la navigation au clavier
 .site-header a:focus-visible,
 .site-header button:focus-visible {
-  outline: 2px solid #9E4127;
+  outline: 2px solid $terracotta;
   outline-offset: 3px;
+}
+
+ // Fond marron et texte crème du footer
+footer {
+  background-color: $marron;
+  color: $creme;
+  font-family: $police-texte;
+  font-weight: $graisse-normale;
+}
+
+// Couleur du texte terracotta dans le footer
+footer .texte-terracotta {
+  color: $terracotta;
+  font-family: $police-texte;
+  font-weight: $graisse-semi-grasse;
 }

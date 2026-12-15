@@ -3,28 +3,20 @@
 @import "custom";
 
 html {
-$FondPrincipal: #FFF8F0;   // Fond principal	   	 	 	 	 
-$TexteEtBoutonPrincipal: #3A2A24;   // Texte et bouton principal   	 	 	 	
-$TexteSecondaire: #6E625C;   // Texte secondaire
-$LiensEtEtatsActifs: #9E4127;   // Liens et états actifs
-$BadgesEtConfirmations: #456247;   // Badges  et confirmations
-$ErreurFormulaire: #A61B1B;   // Erreur formulaire
-$TexteSurFondSombre: #FFFFFF;   // Texte sur fond sombre
-
-font-family: 'Playfair Display', serif;
-font-size: 40px;
-font-weight: bold;
-
-font-family: 'Playfair Display', serif;
-font-size: 32px;
-font-weight: bold;
-
-font-family: 'Inter', sans-serif;
-font-size: 16px;
-font-weight: regular;
-line-height: 24px;
-
-font-family: 'Inter', sans-serif;
-font-size: 16px;
-font-weight: semi-bold;
+    position:relative;
+    min-height:100%;
 }
+
+main {
+    padding-bottom: 60px; /* Hauteur du footer */
+    margin-bottom: 250px; /* Hauteur du footer */
+}
+footer.footer {
+    padding: 20px;
+    background-color: #3A2A24;
+    color: $creme;
+    position:absolute;
+    bottom:0;
+    width:100%;
+}
+
