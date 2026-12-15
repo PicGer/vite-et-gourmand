@@ -2,17 +2,88 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>Vite & Gourmand</title>
-    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="scss/main.css"/>
 </head>
+
 <body>
-    <header>Vite & Gourmand</header>
-    <main id="main-page">
-        <h1>Welcome to My Website</h1>
-        <p>This is a sample HTML document.</p>  <!--Le contenu de la page sera ici-->
+            <!-- En-tête commun à toutes les pages -->
+    <header class="site-header">
+
+        <!--
+            navbar : active la présentation de navigation Bootstrap.
+            navbar-expand-lg : affiche les liens sur grand écran
+            et utilise un bouton de menu sur écran plus petit.
+        -->
+        <nav class="navbar navbar-expand-lg" aria-label="Navigation principale">
+
+            <!-- Conteneur qui organise le nom du site et la navigation -->
+            <div class="container">
+
+                <!-- Nom du site : lien vers la page d'accueil -->
+                <a class="navbar-brand" href="/" onclick="route(event)">Vite & Gourmand</a>
+       
+                <!--
+                    Bouton affiché sur petit écran.
+                    Il ouvre et ferme le bloc #navigationPrincipale.
+                    aria-expanded indique si le menu est ouvert ou fermé.
+                -->
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navigationPrincipale"
+                    aria-controls="navigationPrincipale"
+                    aria-expanded="false"
+                    aria-label="Ouvrir ou fermer le menu de navigation">
+
+                    <!-- Icône composée de trois traits -->
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+
+                <!--
+                    collapse navbar-collapse : bloc que Bootstrap
+                    affiche ou replie selon la taille de l'écran.
+                -->
+                <div class="collapse navbar-collapse" id="navigationPrincipale">
+
+                    <!-- ms-auto pousse les liens vers la droite sur ordinateur -->
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="/" onclick="route(event)">Accueil</a>                 
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/galerie" onclick="route(event)">Galerie</a>     
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/carte" onclick="route(event)">La carte</a>  
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/reservations" onclick="route(event)">Réservations</a>      
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/mon-compte" onclick="route(event)">Mon compte</a>  
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/connexion" onclick="route(event)">Connexion</a>   
+                        </li>
+                        <li class="nav-item">
+                            <!-- Lien visuel provisoire : la déconnexion sera codée plus tard -->
+                            <a class="nav-link" href="/deconnexion" onclick="route(event)">Déconnexion</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main id="main-page"></main>
+
+        <p>Voici notre galerie de plats délicieux !</p>  <!--Le contenu de la page sera ici-->
     </main>
-    <button class="btn btn-primary">Cliquez ici</button>
+        <button class="btn btn-primary">Cliquez ici</button>
+        <a href="/page-inconnue" onclick="route(event)">Tester la page 404</a>
     <footer>Le footer de mon site</footer>
 
     <script type="module"src="./Router/router.js"></script>  <!--Inclusion du script de routage-->

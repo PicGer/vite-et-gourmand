@@ -1,0 +1,30 @@
+@import url("../node_modules/bootstrap-icons/font/bootstrap-icons.css");
+
+@import "custom";
+
+html {
+$FondPrincipal: #FFF8F0;   // Fond principal	   	 	 	 	 
+$TexteEtBoutonPrincipal: #3A2A24;   // Texte et bouton principal   	 	 	 	
+$TexteSecondaire: #6E625C;   // Texte secondaire
+$LiensEtEtatsActifs: #9E4127;   // Liens et états actifs
+$BadgesEtConfirmations: #456247;   // Badges  et confirmations
+$ErreurFormulaire: #A61B1B;   // Erreur formulaire
+$TexteSurFondSombre: #FFFFFF;   // Texte sur fond sombre
+
+font-family: 'Playfair Display', serif;
+font-size: 40px;
+font-weight: bold;
+
+font-family: 'Playfair Display', serif;
+font-size: 32px;
+font-weight: bold;
+
+font-family: 'Inter', sans-serif;
+font-size: 16px;
+font-weight: regular;
+line-height: 24px;
+
+font-family: 'Inter', sans-serif;
+font-size: 16px;
+font-weight: semi-bold;
+}

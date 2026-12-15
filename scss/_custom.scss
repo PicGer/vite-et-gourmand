@@ -1,0 +1,109 @@
+
+// Design System / Personnalisation des variables Bootstap
+
+// 1. Couleurs du design system
+
+$creme: #FFF8F0;
+$marron: #3A2A24;
+$marron-glace: #6E625C;
+$terracotta: #9E4127;
+$vert-kaki: #456247;
+$rouge: #A61B1B;
+$blanc: #FFFFFF;
+
+// 2. Typographies
+
+// Familles de polices
+$police-titres: "Playfair Display", serif;
+$police-texte: "Inter", sans-serif;
+
+// Tailles
+$taille-titre-principal: 40px;
+$taille-titre-section: 32px;
+$taille-texte: 16px;
+$taille-bouton: 16px;
+
+// Graisses : 400 = normal, 600 = semi-gras, 700 = gras
+$graisse-normale: 400;
+$graisse-semi-grasse: 600;
+$graisse-grasse: 700;
+
+// Espace entre les lignes du texte courant
+$interligne-texte: 24px;
+
+// 3. Variables de Bootstrap
+// À déclarer avant son import
+
+$primary: $marron;
+$secondary: $marron-glace;
+$success: $vert-kaki;
+$danger: $rouge;
+
+$body-bg: $creme;
+$body-color: $marron;
+$link-color: $terracotta;
+
+// 4. Import de Bootstrap
+
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+// 5. Styles de ton site
+
+body {
+  font-family: $police-texte;
+  font-size: $taille-texte;
+  font-weight: $graisse-normale;
+  line-height: $interligne-texte;
+}
+
+h1 {
+  font-family: $police-titres;
+  font-size: $taille-titre-principal;
+  font-weight: $graisse-grasse;
+}
+
+h2 {
+  font-family: $police-titres;
+  font-size: $taille-titre-section;
+  font-weight: $graisse-grasse;
+}
+
+.btn {
+  font-family: $police-texte;
+  font-size: $taille-bouton;
+  font-weight: $graisse-semi-grasse;
+}
+
+@import "../node_modules/bootstrap/scss/bootstrap";     // Option A: Inclure la Bibliothèque Bootstrap
+
+// Fond crème de l'en-tête
+.site-header {
+  background-color: #FFF8F0;
+}
+
+// Nom du site
+.site-header .navbar-brand {
+  color: #3A2A24;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+}
+
+// Liens de navigation
+.site-header .nav-link {
+  color: #3A2A24;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+}
+
+// Couleur des liens au survol ou au clavier
+.site-header .nav-link:hover,
+.site-header .nav-link:focus-visible {
+  color: #9E4127;
+}
+
+// Repère visible pendant la navigation au clavier
+.site-header a:focus-visible,
+.site-header button:focus-visible {
+  outline: 2px solid #9E4127;
+  outline-offset: 3px;
+}
