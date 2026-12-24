@@ -72,44 +72,98 @@
             </div>
         </nav>
     </header>
+    <!--Le rooter insère le contenu de la page-->
     <main id="main-page"></main>
 
-        <a href="/page-inconnue" onclick="route(event)">Tester la page 404</a>
+    <!-- Pied de page -->
     <footer class="footer text-center">
         <div class="container">
-            <div class="row">
-                <div class="col-md-6 col-lg-4">
-                    <h3>Vite & Gourmand</h3>
-                    <p>123 Rue de la Gastronomie<br>
-                        64000 Pau
-                    </p>                    
+
+            <!-- Ligne des trois colonnes -->
+            <div class="row footer-colonnes">
+
+                <!-- Colonne 1 : nom et adresse -->
+                <div class="col-12 col-lg-4 footer-colonne">
+
+                    <h2 class="footer-logo">Vite &amp; Gourmand</h2>
+
+                    <h3 class="footer-titre">Adresse</h3>
+
+                    <p>
+                        123 Rue de la Gastronomie<br>
+                        64000 Pau<br>
+                        05 56 02 03 04
+                    </p>
+
                 </div>
-                <div class="col-md-12 col-lg-4">                 
-                    <h3 class="texte-terracotta">Nos Horaires</h3>
-                    <p>Du Lundi au Vendredi De 9h à 18h<br>
-                    Samedi De 10h à 16h<br>
-                    Dimanche Fermé</p>
+
+                <!-- Colonne 2 : horaires -->
+                <div class="col-12 col-lg-4 footer-colonne">
+
+                    <h3 class="texte-terracotta">Nos horaires</h3>
+
+                    <p>S
+                        Du lundi au vendredi : de 9 h à 18 h<br>
+                        Samedi : de 10 h à 16 h<br>
+                        Dimanche : Fermé
+                    </p>
+
                 </div>
-                <div class="col-md-6 col-lg-4">
-                    <h3>Contactez-nous</h3>
-                    <p>Email : contact@vite-et-gourmand.fr<br>
-                    Téléphone : 05 59 02 03 04</p><br>
+
+                <!-- Colonne 3 : contact et réseaux sociaux -->
+                <div class="col-12 col-lg-4 footer-colonne">
+
+                    <h3 class="footer-titre">Contactez-nous</h3>
+
+                    <p>
+                        Email : contact@vite-et-gourmand.fr<br>
+                        Téléphone : 05 56 02 03 04
+                    </p>
+
+                    <!-- Bloc placé SOUS les coordonnées -->
+                    <div class="footer-reseaux-bloc">
+
+                        <p class="footer-reseaux-titre">
+                            Suivez-nous sur les réseaux sociaux :
+                        </p>
+                        <!-- Les liens sont bien À L'INTÉRIEUR de cette div -->
+                        <div class="footer-reseaux">
+                            <a
+                                href="https://www.facebook.com"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Facebook — ouverture dans un nouvel onglet">
+                                <i class="bi bi-facebook" aria-hidden="true"></i>
+                            </a>
+                            <a
+                                href="https://x.com"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="X — ouverture dans un nouvel onglet">
+                                <i class="bi bi-twitter" aria-hidden="true"></i>
+                            </a>
+                            <a
+                                href="https://www.instagram.com"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Instagram — ouverture dans un nouvel onglet">
+                                <i class="bi bi-instagram" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                        <!-- Fin de footer-reseaux -->
+                    </div>
+                    <!-- Fin de footer-reseaux-bloc -->
                 </div>
+                <!-- Fin de la colonne Contact -->
             </div>
-            <div class="col-md-12">
-                <p>Suivez-nous sur les réseaux sociaux :</p>
-                <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook — ouverture dans un nouvel onglet">
-                    <i class="bi bi-facebook"></i>
-                </a>
-                <a href="https://www.twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter — ouverture dans un nouvel onglet">
-                    <i class="bi bi-twitter"></i>
-                </a>
-                <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram — ouverture dans un nouvel onglet">
-                    <i class="bi bi-instagram"></i>
-                </a>
-            </div>
-        <p>© 2027 Vite & Gourmand. Tous droits réservés.</p>
+            <!-- Fin de la ligne des trois colonnes -->
+            <!-- Copyright et informations légales -->
+            <p>
+                © 2027 Vite & Gourmand. Tous droits réservés.
+                Mentions légales. Politique de confidentialité.
+            </p>
         </div>
+        <!-- Fin du conteneur -->
     </footer>
 
     <script type="module" src="./Router/router.js"></script>  <!--Inclusion du script de routage-->

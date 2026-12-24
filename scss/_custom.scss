@@ -99,7 +99,7 @@ h2 {
 }
 
 // Couleur des liens au survol ou au clavier
-.site-header .nav-link:hover,
+.site-header .nav-link:hover
 .site-header .nav-link:focus-visible {
   color: $terracotta;
 }
@@ -124,4 +124,107 @@ footer .texte-terracotta {
   color: $terracotta;
   font-family: $police-texte;
   font-weight: $graisse-semi-grasse;
+}
+// FOOTER
+
+// Fond marron et texte crème
+.footer {
+  background-color: $marron;
+  color: $creme;
+  font-family: $police-texte;
+  padding: 32px 0 16px;
+}
+
+// Espace entre les colonnes sur mobile
+.footer-colonne {
+  margin-bottom: 24px;
+}
+
+// Nom de l'entreprise
+.footer-logo {
+  color: $creme;
+  font-family: $police-texte;
+  font-size: 20px;
+  font-weight: $graisse-grasse;
+  margin-bottom: 12px;
+}
+
+// Titres des colonnes
+.footer-titre {
+  color: $creme;
+  font-family: $police-texte;
+  font-size: 16px;
+  font-weight: $graisse-grasse;
+  margin-bottom: 4px;
+}
+
+// Texte du footer
+.footer p {
+  margin-bottom: 0;
+  line-height: 1.4;
+}
+
+// Liens visibles sur le fond marron
+.footer a {
+  color: $creme;
+}
+
+// Repère visible au clavier
+.footer a:focus-visible {
+  outline: 2px solid $creme;
+  outline-offset: 3px;
+}
+
+// Bloc des réseaux sociaux placé sous « Contactez-nous »
+.footer-reseaux-bloc {
+  text-align: center;
+  justify-content: flex-end;
+}
+
+// Texte au-dessus des icônes
+.footer .footer-reseaux-titre {
+  margin-top: 20px;
+  margin-bottom: 6px;
+  font-weight: $graisse-semi-grasse;
+}
+
+// Icônes sur une ligne, alignées à gauche
+.footer-reseaux {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+// Couleur et taille des icônes
+.footer .footer-reseaux a {
+  color: $terracotta;
+  font-size: 20px;
+}
+
+// Repère visible lorsqu'on navigue au clavier
+.footer .footer-reseaux a:focus-visible {
+  outline: 2px solid $creme;
+  outline-offset: 3px;
+}
+
+// Copyright et liens légaux en bas du footer
+.footer-bas {
+  font-size: 12px;
+}
+
+// Organisation des liens légaux
+.footer-bas nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 12px;
+  margin-top: 4px;
+}
+
+// Sur grand écran, réduit l'espace sous les colonnes
+@media (min-width: 992px) {
+  .footer-colonne {
+    margin-bottom: 12px;
+  }
 }

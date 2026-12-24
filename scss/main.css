@@ -12044,8 +12044,7 @@ h2, .h2 {
   font-weight: 600;
 }
 
-.site-header .nav-link:hover,
-.site-header .nav-link:focus-visible {
+.site-header .nav-link:hover .site-header .nav-link:focus-visible {
   color: #9E4127;
 }
 
@@ -12068,6 +12067,92 @@ footer .texte-terracotta {
   font-weight: 600;
 }
 
+.footer {
+  background-color: #3A2A24;
+  color: #FFF8F0;
+  font-family: "Inter", sans-serif;
+  padding: 32px 0 16px;
+}
+
+.footer-colonne {
+  margin-bottom: 24px;
+}
+
+.footer-logo {
+  color: #FFF8F0;
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.footer-titre {
+  color: #FFF8F0;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.footer p {
+  margin-bottom: 0;
+  line-height: 1.4;
+}
+
+.footer a {
+  color: #FFF8F0;
+}
+
+.footer a:focus-visible {
+  outline: 2px solid #FFF8F0;
+  outline-offset: 3px;
+}
+
+.footer-reseaux-bloc {
+  text-align: center;
+  justify-content: flex-end;
+}
+
+.footer .footer-reseaux-titre {
+  margin-top: 20px;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.footer-reseaux {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer .footer-reseaux a {
+  color: #9E4127;
+  font-size: 20px;
+}
+
+.footer .footer-reseaux a:focus-visible {
+  outline: 2px solid #FFF8F0;
+  outline-offset: 3px;
+}
+
+.footer-bas {
+  font-size: 12px;
+}
+
+.footer-bas nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 12px;
+  margin-top: 4px;
+}
+
+@media (min-width: 992px) {
+  .footer-colonne {
+    margin-bottom: 12px;
+  }
+}
 html {
   position: relative;
   min-height: 100%;
@@ -12076,6 +12161,7 @@ html {
 main {
   padding-bottom: 60px; /* Hauteur du footer */
   margin-bottom: 250px; /* Hauteur du footer */
+  margin-left: 20px;
 }
 
 footer.footer {
